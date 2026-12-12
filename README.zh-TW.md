@@ -38,7 +38,7 @@
 | 使用 / 測試場景 | 存取位址 / 取得方式 | 說明 |
 |---|---|---|
 | **線上測試網址（Web Preview）** | [https://peteliao.github.io/RenScope/](https://peteliao.github.io/RenScope/) | GitHub Pages 純靜態測試位址（已啟用並自動部署） |
-| **單檔案離線發行包** | [`apps/web/dist/index.html`](apps/web/dist/index.html) / [Releases](https://github.com/Peteliao/RenScope/releases) | 僅 **782.2 KB** 的單檔案 HTML，下載至本機後斷網雙擊即可完整運行 |
+| **單檔案離線發行包** | [下載 index.html（782.2 KB）](https://github.com/Peteliao/RenScope/releases/download/v1.0/index.html) / [Releases](https://github.com/Peteliao/RenScope/releases) | 單檔案 HTML，下載至本機後斷網雙擊即可完整運行 |
 | **本機 HTTP 測試網址** | `http://localhost:4173/` | 於專案根目錄執行 `npm run build:web && npm run preview -w @daliuren/web` 啟動本機預覽 |
 | **本機 `file://` 離線測試位址** | `file:///<你的本機路徑>/RenScope/apps/web/dist/index.html` | 已通過真實無頭 Chrome 雙協議 17/17 步實測，支援本機直接開啟排盤、存檔與匯出長圖 |
 
@@ -201,7 +201,7 @@ RenScope/
 ## 快速開始：本機使用、開發與靜態託管
 
 ### 1. 直接離線使用（一般使用者）
-直接下載 [`apps/web/dist/index.html`](apps/web/dist/index.html)（或 Releases 頁面附件），**無須安裝 Node.js 或任何依賴，斷網狀態用 Chrome / Edge 雙擊即可使用**。
+直接下載 [v1.0 單檔案 index.html](https://github.com/Peteliao/RenScope/releases/download/v1.0/index.html)（或 [Releases 頁面](https://github.com/Peteliao/RenScope/releases)其他版本附件），**無須安裝 Node.js 或任何依賴，斷網狀態用 Chrome / Edge 雙擊即可使用**。
 
 ### 2. 本機開發與全量重現（開發者）
 環境需求：**Node.js >= 22.12（建議 22.17）**、**Chrome / Edge**（僅執行無頭 E2E 時需要）。
