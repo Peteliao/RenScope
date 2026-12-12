@@ -37,7 +37,7 @@
 
 | 使用 / 测试场景 | 访问地址 / 获取方式 | 说明 |
 |---|---|---|
-| **在线测试网址（Web Preview）** | `https://peteliao.github.io/RenScope/` | GitHub Pages 纯静态测试地址（需在仓库 Settings → Pages 启用后生效） |
+| **在线测试网址（Web Preview）** | [https://peteliao.github.io/RenScope/](https://peteliao.github.io/RenScope/) | GitHub Pages 纯静态测试地址（已启用并自动部署） |
 | **单文件离线发行包** | [`apps/web/dist/index.html`](apps/web/dist/index.html) / [Releases](https://github.com/Peteliao/RenScope/releases) | 仅 **782.2 KB** 的单文件 HTML，下载到本地后断网双击即可完整运行 |
 | **本地 HTTP 测试网址** | `http://localhost:4173/` | 在项目根目录执行 `npm run build:web && npm run preview -w @daliuren/web` 启动本地预览 |
 | **本地 `file://` 离线测试地址** | `file:///<你的本地路径>/RenScope/apps/web/dist/index.html` | 已通过真实无头 Chrome 双协议 17/17 步实测，支持本地直接打开排盘、存档与导出长图 |
