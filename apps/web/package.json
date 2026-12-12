@@ -1,0 +1,29 @@
+{
+  "name": "@daliuren/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build && node scripts/inject-csp.mjs",
+    "build:single": "tsc --noEmit -p tsconfig.json && vite build && node scripts/inject-csp.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@daliuren/calendar": "0.1.0",
+    "@daliuren/core": "0.1.0",
+    "dexie": "^4.4.7",
+    "html-to-image": "^1.11.13",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "fake-indexeddb": "^6.2.9",
+    "vite": "^7.0.0"
+  }
+}

@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.17.0'
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Unit tests (includes diff suite in CI)
+        run: npm test
+        env:
+          RENSCOPE_DIFF: '1'
+      - name: Traditional map freshness
+        run: npm run check:trad
+      - name: Audit dependency licenses
+        run: npm run audit:licenses
+      - name: Build single file
+        run: npm run build:web
+      - name: Verify single file
+        run: npm run verify:single
+      - name: End-to-end Chrome (http + file)
+        run: npm run e2e:chrome

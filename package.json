@@ -1,0 +1,26 @@
+{
+  "name": "renscope",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p packages/core/tsconfig.json && tsc --noEmit -p packages/calendar/tsconfig.json && tsc --noEmit -p apps/web/tsconfig.json",
+    "test": "node scripts/run-vitest.mjs run",
+    "dev:web": "npm run dev -w @daliuren/web",
+    "build:web": "npm run build -w @daliuren/web",
+    "build:single": "npm run build -w @daliuren/web",
+    "audit:licenses": "node scripts/license-audit.mjs",
+    "verify:single": "node scripts/verify-single-file.mjs",
+    "check:trad": "node scripts/make-trad-map.mjs --check",
+    "e2e:chrome": "node apps/web/scripts/e2e-chrome.mjs"
+  },
+  "devDependencies": {
+    "liuren-ts-lib": "^3.1.0",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
