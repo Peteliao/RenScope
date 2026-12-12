@@ -37,7 +37,7 @@
 
 | 使用 / 測試場景 | 存取位址 / 取得方式 | 說明 |
 |---|---|---|
-| **線上測試網址（Web Preview）** | `https://Peteliao.github.io/RenScope/` | GitHub Pages 純靜態測試位址（須在存放庫 Settings → Pages 啟用後生效） |
+| **線上測試網址（Web Preview）** | `https://peteliao.github.io/RenScope/` | GitHub Pages 純靜態測試位址（須在存放庫 Settings → Pages 啟用後生效） |
 | **單檔案離線發行包** | [`apps/web/dist/index.html`](apps/web/dist/index.html) / [Releases](https://github.com/Peteliao/RenScope/releases) | 僅 **782.2 KB** 的單檔案 HTML，下載至本機後斷網雙擊即可完整運行 |
 | **本機 HTTP 測試網址** | `http://localhost:4173/` | 於專案根目錄執行 `npm run build:web && npm run preview -w @daliuren/web` 啟動本機預覽 |
 | **本機 `file://` 離線測試位址** | `file:///<你的本機路徑>/RenScope/apps/web/dist/index.html` | 已通過真實無頭 Chrome 雙協議 17/17 步實測，支援本機直接開啟排盤、存檔與匯出長圖 |
